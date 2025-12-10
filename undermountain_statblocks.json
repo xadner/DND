@@ -1,0 +1,1328 @@
+{
+  "creatures": [
+    {
+      "name": "Grimlock",
+      "size": "Medium",
+      "type": "humanoid (grimlock)",
+      "alignment": "Neutral Evil",
+      "ac": 11,
+      "hp": 11,
+      "speed": "30 ft.",
+      "str": 16,
+      "dex": 12,
+      "con": 12,
+      "int": 9,
+      "wis": 8,
+      "cha": 6,
+      "skills": "Athletics +5, Perception +3, Stealth +3",
+      "immunities": "Blinded",
+      "senses": "Blindsight 30 ft. (blind beyond), Passive Perception 13",
+      "languages": "Undercommon",
+      "cr": "1/4",
+      "abilities": [
+        "Blind Senses: Can't use blindsight while deafened and unable to smell",
+        "Keen Hearing and Smell: Advantage on Perception checks that rely on hearing or smell",
+        "Stone Camouflage: Advantage on Stealth checks in rocky terrain"
+      ],
+      "actions": [
+        "Spiked Bone Club: +5 to hit, 5 ft., 1d4+3 bludgeoning plus 1d4 piercing"
+      ]
+    },
+    {
+      "name": "Derro",
+      "size": "Small",
+      "type": "humanoid (derro)",
+      "alignment": "Chaotic Evil",
+      "ac": 13,
+      "hp": 13,
+      "speed": "30 ft.",
+      "str": 10,
+      "dex": 14,
+      "con": 12,
+      "int": 11,
+      "wis": 5,
+      "cha": 9,
+      "skills": "Stealth +4",
+      "senses": "Darkvision 120 ft., Passive Perception 7",
+      "languages": "Dwarvish, Undercommon",
+      "cr": "1/4",
+      "abilities": [
+        "Magic Resistance: Advantage on saves vs spells",
+        "Sunlight Sensitivity: Disadvantage in sunlight"
+      ],
+      "actions": [
+        "Hooked Spear: +2 to hit, 5 ft., 1d6 piercing, if target Medium or smaller, DC 11 STR save or knocked prone",
+        "Light Crossbow: +4 to hit, 80/320 ft., 1d8+2 piercing"
+      ]
+    },
+    {
+      "name": "Kuo-toa",
+      "size": "Medium",
+      "type": "humanoid (kuo-toa)",
+      "alignment": "Neutral Evil",
+      "ac": 13,
+      "hp": 18,
+      "speed": "30 ft., swim 30 ft.",
+      "str": 13,
+      "dex": 10,
+      "con": 11,
+      "int": 11,
+      "wis": 10,
+      "cha": 8,
+      "skills": "Perception +4",
+      "senses": "Darkvision 120 ft., Passive Perception 14",
+      "languages": "Undercommon",
+      "cr": "1/4",
+      "abilities": [
+        "Amphibious: Can breathe air and water",
+        "Otherworldly Perception: Can sense presence of any creature within 30 ft. that is invisible or on Ethereal Plane. Can pinpoint location if creature moving",
+        "Slippery: Advantage on checks and saves to escape grapple",
+        "Sunlight Sensitivity: Disadvantage in sunlight"
+      ],
+      "actions": [
+        "Bite: +3 to hit, 5 ft., 1d4+1 piercing",
+        "Spear: +3 to hit, 5 ft. or 20/60 ft., 1d6+1 piercing or 1d8+1 (two-handed)",
+        "Net: +3 to hit, 5/15 ft., target restrained (DC 10 STR check or 1d6 slashing to escape, AC 10, 5 HP, destroying net frees creature)"
+      ],
+      "reactions": [
+        "Sticky Shield: When hit by melee, shield sticks to attacker, attacker can't use that weapon until uses action to try DC 11 STR check to pry it off"
+      ]
+    },
+    {
+      "name": "Carrion Crawler",
+      "size": "Large",
+      "type": "monstrosity",
+      "alignment": "Unaligned",
+      "ac": 13,
+      "hp": 51,
+      "speed": "30 ft., climb 30 ft.",
+      "str": 14,
+      "dex": 13,
+      "con": 16,
+      "int": 1,
+      "wis": 12,
+      "cha": 5,
+      "skills": "Perception +3",
+      "senses": "Darkvision 60 ft., Passive Perception 13",
+      "cr": "2",
+      "abilities": [
+        "Keen Smell: Advantage on Perception checks that rely on smell",
+        "Spider Climb: Climb difficult surfaces/upside down"
+      ],
+      "actions": [
+        "Multiattack: Two tentacle attacks",
+        "Tentacles: +8 to hit, 10 ft., 1d4+2 poison, DC 13 CON save or poisoned 1 min and paralyzed while poisoned (repeat save each turn)",
+        "Bite: +4 to hit, 5 ft., 2d4+2 piercing"
+      ]
+    },
+    {
+      "name": "Mimic",
+      "size": "Medium",
+      "type": "monstrosity",
+      "alignment": "Neutral",
+      "ac": 12,
+      "hp": 58,
+      "speed": "15 ft.",
+      "str": 17,
+      "dex": 12,
+      "con": 15,
+      "int": 5,
+      "wis": 13,
+      "cha": 8,
+      "skills": "Stealth +5",
+      "immunities": "Acid",
+      "senses": "Darkvision 60 ft., Passive Perception 11",
+      "cr": "2",
+      "abilities": [
+        "Shapechanger: Can polymorph into object or back, stats same. Equipment not transformed. Reverts if dies",
+        "Adhesive (Object Form Only): Creature touches mimic, DC 13 STR save or adhered (escape DC 13 STR check). Advantage if creature/object within 5 ft. not adhered",
+        "False Appearance (Object Form Only): Indistinguishable from ordinary object",
+        "Grappler: Advantage on attack rolls vs creature grappled"
+      ],
+      "actions": [
+        "Pseudopod: +5 to hit, 5 ft., 1d8+3 bludgeoning, if in object form, target subjected to Adhesive",
+        "Bite: +5 to hit, 5 ft., 1d8+3 piercing plus 1d8 acid"
+      ]
+    },
+    {
+      "name": "Roper",
+      "size": "Large",
+      "type": "monstrosity",
+      "alignment": "Neutral Evil",
+      "ac": 20,
+      "hp": 93,
+      "speed": "10 ft., climb 10 ft.",
+      "str": 18,
+      "dex": 8,
+      "con": 17,
+      "int": 7,
+      "wis": 16,
+      "cha": 6,
+      "skills": "Perception +6, Stealth +5",
+      "senses": "Darkvision 60 ft., Passive Perception 16",
+      "cr": "5",
+      "abilities": [
+        "False Appearance: Indistinguishable from normal cave formation while motionless",
+        "Grasping Tendrils: Can have up to six tendrils at once. Each can grapple one creature (DC 15 to escape). Damaged tendril released, dealt 10 damage, can be attacked (AC 20), destroying tendril deals no damage to roper. Can extrude replacement tendril on next turn",
+        "Spider Climb: Climb difficult surfaces/upside down"
+      ],
+      "actions": [
+        "Multiattack: Three tendril attacks or one bite and three tendril attacks",
+        "Bite: +7 to hit, 5 ft., 4d8+4 piercing",
+        "Tendril: +7 to hit, 50 ft., target grappled (DC 15). Until grapple ends, target restrained, takes 1d6 bludgeoning at start of each roper's turn, roper can't use same tendril on another target",
+        "Reel: Pulls each creature grappled by tendrils up to 25 ft. toward it"
+      ]
+    }
+  ]
+}"name": "Death Knight",
+      "size": "Medium",
+      "type": "undead",
+      "alignment": "Chaotic Evil",
+      "ac": 20,
+      "hp": 180,
+      "speed": "30 ft.",
+      "str": 20,
+      "dex": 11,
+      "con": 20,
+      "int": 12,
+      "wis": 16,
+      "cha": 18,
+      "saves": "Dex +6, Wis +9, Cha +10",
+      "immunities": "Necrotic, poison",
+      "senses": "Darkvision 120 ft., Passive Perception 13",
+      "languages": "Abyssal, Common",
+      "cr": "17",
+      "abilities": [
+        "Magic Resistance: Advantage on saves vs spells",
+        "Marshal Undead: Undead within 30 ft. have advantage on saves vs features that turn undead",
+        "Spellcasting: Cha, DC 18, +10 to hit. At will: detect magic, spare the dying. 1st (4): command, compelled duel. 2nd (3): hold person, spiritual weapon. 3rd (2): dispel magic"
+      ],
+      "actions": [
+        "Multiattack: Three longsword attacks",
+        "Longsword: +11 to hit, 5 ft., 1d8+5 slashing or 1d10+5 (two-handed) plus 4d8 necrotic",
+        "Hellfire Orb (1/Day): Hurls magical ball of fire 120 ft., explodes 20-ft. radius, DC 18 DEX save or 7d6 fire plus 7d6 necrotic"
+      ],
+      "reactions": [
+        "Parry: +6 AC vs one melee attack"
+      ]
+    },
+    {
+      "name": "Beholder Zombie",
+      "size": "Large",
+      "type": "undead",
+      "alignment": "Neutral Evil",
+      "ac": 15,
+      "hp": 93,
+      "speed": "0 ft., fly 20 ft. (hover)",
+      "str": 10,
+      "dex": 8,
+      "con": 16,
+      "int": 3,
+      "wis": 8,
+      "cha": 5,
+      "saves": "Wis +2",
+      "immunities": "Poison",
+      "senses": "Darkvision 60 ft., Passive Perception 9",
+      "cr": "5",
+      "abilities": [
+        "Undead Fortitude: If damage reduces to 0 HP, DC 5+damage CON save to drop to 1 HP instead (unless radiant or crit)"
+      ],
+      "actions": [
+        "Bite: +3 to hit, 5 ft., 4d6 piercing",
+        "Eye Ray: Shoots three random eye rays at 1-3 targets within 60 ft. 1-Enervation Ray: +5 to hit, 3d8 necrotic, target max HP reduced by amount. 2-Paralyzing Ray: DC 14 CON save or paralyzed 1 min (repeat save each turn). 3-Disintegration Ray: DC 14 DEX save or 6d8 force, if reduced to 0 HP disintegrated"
+      ]
+    },
+    {
+      "name": "Bodak",
+      "size": "Medium",
+      "type": "undead",
+      "alignment": "Chaotic Evil",
+      "ac": 15,
+      "hp": 58,
+      "speed": "30 ft.",
+      "str": 15,
+      "dex": 16,
+      "con": 12,
+      "int": 7,
+      "wis": 12,
+      "cha": 12,
+      "skills": "Perception +4, Stealth +6",
+      "resistances": "Cold, fire, necrotic; bludgeoning, piercing, slashing from nonmagical attacks",
+      "immunities": "Lightning, poison",
+      "senses": "Darkvision 120 ft., Passive Perception 14",
+      "languages": "Abyssal, languages it knew in life",
+      "cr": "6",
+      "abilities": [
+        "Aura of Annihilation: Bodak can activate or deactivate as bonus action. 30 ft., each creature that starts turn there takes 2d6 necrotic. Undead and fiends ignore",
+        "Death Gaze: When creature starts turn within 30 ft. and can see bodak's eyes, if bodak not incapacitated and can see creature, DC 13 CON save or takes 3d10 psychic (undead and constructs immune). Unless surprised, creature can avert eyes to avoid save. If does so, can't see bodak until start of next turn. If looks at bodak, must immediately save",
+        "Sunlight Hypersensitivity: Takes 5 radiant at start of turn in sunlight, disadvantage while in sunlight"
+      ],
+      "actions": [
+        "Fist: +5 to hit, 5 ft., 1d4+2 bludgeoning plus 2d8 necrotic",
+        "Withering Gaze: One creature within 60 ft. can see, DC 13 CON save or 4d10 necrotic, incapacitated until end of bodak's next turn"
+      ]
+    },
+    {
+      "name": "Cult Fanatic",
+      "size": "Medium",
+      "type": "humanoid (any)",
+      "alignment": "Any non-good",
+      "ac": 13,
+      "hp": 33,
+      "speed": "30 ft.",
+      "str": 11,
+      "dex": 14,
+      "con": 12,
+      "int": 10,
+      "wis": 13,
+      "cha": 14,
+      "skills": "Deception +4, Persuasion +4, Religion +2",
+      "senses": "Passive Perception 11",
+      "languages": "Any one",
+      "cr": "2",
+      "abilities": [
+        "Dark Devotion: Advantage on saves vs charmed or frightened",
+        "Spellcasting: Wis, DC 11, +3 to hit. Cantrips: light, sacred flame, thaumaturgy. 1st (4): command, inflict wounds, shield of faith. 2nd (3): hold person, spiritual weapon"
+      ],
+      "actions": [
+        "Multiattack: Two melee attacks",
+        "Dagger: +4 to hit, 5 ft. or 20/60 ft., 1d4+2 piercing"
+      ]
+    },
+    {
+      "name": "Priest of Bane",
+      "size": "Medium",
+      "type": "humanoid (any)",
+      "alignment": "Lawful Evil",
+      "ac": 15,
+      "hp": 40,
+      "speed": "30 ft.",
+      "str": 14,
+      "dex": 10,
+      "con": 14,
+      "int": 13,
+      "wis": 16,
+      "cha": 13,
+      "skills": "Medicine +7, Persuasion +3, Religion +5",
+      "senses": "Passive Perception 13",
+      "languages": "Any two",
+      "cr": "4",
+      "abilities": [
+        "Divine Eminence: As bonus action, expend spell slot to heal 1d8 per slot level",
+        "Spellcasting: Wis, DC 13, +5 to hit. Cantrips: light, mending, sacred flame, thaumaturgy. 1st (4): bane, command, cure wounds, inflict wounds, sanctuary. 2nd (3): blindness/deafness, hold person, spiritual weapon. 3rd (2): bestow curse, dispel magic, spirit guardians"
+      ],
+      "actions": [
+        "Mace: +4 to hit, 5 ft., 1d6+2 bludgeoning plus 2d8 necrotic (once per turn)"
+      ]
+    },
+    {
+      "name": "Blackguard",
+      "size": "Medium",
+      "type": "humanoid (any)",
+      "alignment": "Non-good",
+      "ac": 18,
+      "hp": 153,
+      "speed": "30 ft.",
+      "str": 18,
+      "dex": 11,
+      "con": 18,
+      "int": 11,
+      "wis": 14,
+      "cha": 15,
+      "saves": "Wis +5, Cha +5",
+      "skills": "Athletics +7, Deception +5, Intimidation +5",
+      "senses": "Passive Perception 12",
+      "languages": "Any one",
+      "cr": "8",
+      "abilities": [
+        "Spellcasting: Cha, DC 13. 1st (4): command, protection from good/evil, thunderous smite. 2nd (2): branding smite, find steed"
+      ],
+      "actions": [
+        "Multiattack: Three attacks with glaive or shortbow",
+        "Glaive: +7 to hit, 10 ft., 1d10+4 slashing plus 2d8 necrotic",
+        "Shortbow: +3 to hit, 80/320 ft., 1d6 piercing",
+        "Dreadful Aspect (Recharges after Short/Long Rest): 30 ft., each enemy DC 13 WIS save or frightened 1 min (repeat save each turn, immune 24 hours if succeeds)"
+      ]
+    },
+    {
+      "name": "Intellect Devourer",
+      "size": "Tiny",
+      "type": "aberration",
+      "alignment": "Lawful Evil",
+      "ac": 12,
+      "hp": 21,
+      "speed": "40 ft.",
+      "str": 6,
+      "dex": 14,
+      "con": 13,
+      "int": 12,
+      "wis": 11,
+      "cha": 10,
+      "resistances": "Bludgeoning, piercing, slashing from nonmagical attacks",
+      "immunities": "Blinded, emotion, exhaustion, prone",
+      "senses": "Blindsight 60 ft. (blind beyond), Passive Perception 10",
+      "languages": "Understands Deep Speech but can't speak, telepathy 60 ft.",
+      "cr": "2",
+      "abilities": [
+        "Detect Sentience: Senses presence/location of creatures within 300 ft. with INT 3+",
+        "Body Thief: Takes over incapacitated humanoid within 5 ft. (DC 12 INT save), body becomes incapacitated while intellect devourer inside, controls body but doesn't have creature's knowledge"
+      ],
+      "actions": [
+        "Multiattack: One with claws, uses Devour Intellect",
+        "Claws: +4 to hit, 5 ft., 2d4+2 slashing",
+        "Devour Intellect: Target creature within 10 ft. can see, DC 12 INT save or takes 2d10 psychic, target INT reduced by 1d4 (reduced to 0 = unconscious until regain 1 INT, dies if INT stays 0 for 24 hours)"
+      ]
+    },
+    {
+      "name": "Spectator",
+      "size": "Medium",
+      "type": "aberration",
+      "alignment": "Lawful Neutral",
+      "ac": 14,
+      "hp": 39,
+      "speed": "0 ft., fly 30 ft. (hover)",
+      "str": 8,
+      "dex": 14,
+      "con": 14,
+      "int": 13,
+      "wis": 14,
+      "cha": 11,
+      "skills": "Perception +6",
+      "senses": "Darkvision 120 ft., Passive Perception 16",
+      "languages": "Deep Speech, Undercommon, telepathy 120 ft.",
+      "cr": "3",
+      "actions": [
+        "Bite: +1 to hit, 5 ft., 2d6 piercing",
+        "Eye Rays: Shoots two random eye rays at 1-2 creatures within 90 ft. 1-Confusion Ray: DC 13 WIS save or can't take reactions, rolls d10 each turn for behavior (1-2 move random, 3-6 no action, 7-8 melee attack random, 9-10 acts normally), lasts 1 min (repeat save each turn). 2-Paralyzing Ray: DC 13 CON save or paralyzed 1 min (repeat save each turn). 3-Fear Ray: DC 13 WIS save or frightened 1 min (repeat save each turn). 4-Wounding Ray: +5 to hit, 3d10 necrotic"
+      ],
+      "reactions": [
+        "Spell Reflection: If spectator makes successful save vs spell or spell attack roll misses it, can choose another creature within 30 ft. it can see. Spell targets chosen creature or spectator has advantage on save vs chosen creature"
+      ]
+    },
+    {
+      "name": "Nothic",
+      "size": "Medium",
+      "type": "aberration",
+      "alignment": "Neutral Evil",
+      "ac": 15,
+      "hp": 45,
+      "speed": "30 ft.",
+      "str": 14,
+      "dex": 16,
+      "con": 16,
+      "int": 13,
+      "wis": 10,
+      "cha": 8,
+      "skills": "Arcana +3, Insight +4, Perception +2, Stealth +5",
+      "senses": "Truesight 120 ft., Passive Perception 12",
+      "languages": "Undercommon",
+      "cr": "2",
+      "abilities": [
+        "Keen Sight: Advantage on Perception checks that rely on sight",
+        "Weird Insight: Target creature within 30 ft. can see, DC 12 WIS save or nothic learns one fact/secret about target (DM's choice)"
+      ],
+      "actions": [
+        "Multiattack: Two claw attacks",
+        "Claw: +4 to hit, 5 ft., 1d6+3 slashing",
+        "Rotting Gaze: One creature within 30 ft. can see, DC 12 CON save or 3d6 necrotic, target disadvantage on attacks rolls until end of nothic's next turn"
+      ]
+    },
+    {
+      "name": "Gibbering Mouther",
+      "size": "Medium",
+      "type": "aberration",
+      "alignment": "Neutral",
+      "ac": 9,
+      "hp": 67,
+      "speed": "10 ft., swim 10 ft.",
+      "str": 10,
+      "dex": 8,
+      "con": 16,
+      "int": 3,
+      "wis": 10,
+      "cha": 6,
+      "resistances": "Prone",
+      "senses": "Darkvision 60 ft., Passive Perception 10",
+      "cr": "2",
+      "abilities": [
+        "Aberrant Ground: Ground within 10 ft. is doughlike difficult terrain, creature starts turn there DC 10 STR save or speed 0 until start of next turn",
+        "Gibbering: Each creature that starts turn within 20 ft. and can hear DC 10 WIS save or can't take reactions until start of next turn, roll d8 for move (1-4 no move, 5-6 move half away, 7-8 move half toward)"
+      ],
+      "actions": [
+        "Multiattack: If can, uses Blinding Spittle, then makes one bite attack per creature grappled",
+        "Bites: +2 to hit, 5 ft., 5d6 piercing, if target Medium or smaller, must succeed DC 10 STR save or knocked prone, if target killed mouther regains HP equal to damage",
+        "Blinding Spittle (Recharge 5-6): Spits 15-ft. cone of blinding chemical, each creature DC 13 DEX save or blinded until end of mouther's next turn"
+      ]
+    },
+    {
+      "name": "Helmed Horror",
+      "size": "Medium",
+      "type": "construct",
+      "alignment": "Neutral",
+      "ac": 20,
+      "hp": 60,
+      "speed": "30 ft., fly 30 ft.",
+      "str": 18,
+      "dex": 13,
+      "con": 16,
+      "int": 10,
+      "wis": 10,
+      "cha": 10,
+      "skills": "Perception +4",
+      "resistances": "Bludgeoning, piercing, slashing from nonmagical attacks",
+      "immunities": "Force, necrotic, poison",
+      "senses": "Blindsight 60 ft. (blind beyond), Passive Perception 14",
+      "languages": "Understands creator's languages but can't speak",
+      "cr": "4",
+      "abilities": [
+        "Magic Resistance: Advantage on saves vs spells",
+        "Spell Immunity: Immune to three specific spells chosen by creator"
+      ],
+      "actions": [
+        "Multiattack: Two longsword attacks",
+        "Longsword: +6 to hit, 5 ft., 1d8+4 slashing or 1d10+4 (two-handed)"
+      ]
+    },
+    {
+      "name": "Ochre Jelly",
+      "size": "Large",
+      "type": "ooze",
+      "alignment": "Unaligned",
+      "ac": 8,
+      "hp": 45,
+      "speed": "10 ft., climb 10 ft.",
+      "str": 15,
+      "dex": 6,
+      "con": 14,
+      "int": 2,
+      "wis": 6,
+      "cha": 1,
+      "resistances": "Acid",
+      "immunities": "Lightning, slashing",
+      "senses": "Blindsight 60 ft. (blind beyond), Passive Perception 8",
+      "cr": "2",
+      "abilities": [
+        "Amorphous: Move through 1-inch space",
+        "Spider Climb: Climb difficult surfaces/upside down"
+      ],
+      "actions": [
+        "Pseudopod: +4 to hit, 5 ft., 2d6+2 bludgeoning plus 1d6 acid"
+      ],
+      "reactions": [
+        "Split: When Medium or larger and subjected to lightning or slashing, splits into two new jellies if has 10+ HP, each has HP equal to half original rounded down. New jellies one size smaller"
+      ]
+    },
+    {
+      "name": "Black Pudding",
+      "size": "Large",
+      "type": "ooze",
+      "alignment": "Unaligned",
+      "ac": 7,
+      "hp": 85,
+      "speed": "20 ft., climb 20 ft.",
+      "str": 16,
+      "dex": 5,
+      "con": 16,
+      "int": 1,
+      "wis": 6,
+      "cha": 1,
+      "immunities": "Acid, cold, lightning, slashing",
+      "senses": "Blindsight 60 ft. (blind beyond), Passive Perception 8",
+      "cr": "4",
+      "abilities": [
+        "Amorphous: Move through 1-inch space",
+        "Corrosive Form: Creature touches or hits with melee within 5 ft. takes 1d8 acid. Nonmagical weapon made of metal/wood that hits takes permanent -1 penalty (destroyed at -5). Nonmagical ammunition destroyed after dealing damage. If pudding grapples metal/wood object, takes permanent -1 penalty at start of each turn",
+        "Spider Climb: Climb difficult surfaces/upside down"
+      ],
+      "actions": [
+        "Pseudopod: +5 to hit, 5 ft., 1d6+3 bludgeoning plus 4d8 acid, wooden/metal armor takes permanent -1 penalty (destroyed at AC 10)"
+      ],
+      "reactions": [
+        "Split: When Medium or larger and subjected to lightning or slashing, splits into two new puddings if has 10+ HP. New puddings one size smaller"
+      ]
+    },
+    {
+      "name": "Gelatinous Cube",
+      "size": "Large",
+      "type": "ooze",
+      "alignment": "Unaligned",
+      "ac": 6,
+      "hp": 84,
+      "speed": "15 ft.",
+      "str": 14,
+      "dex": 3,
+      "con": 20,
+      "int": 1,
+      "wis": 6,
+      "cha": 1,
+      "immunities": "Lightning",
+      "senses": "Blindsight 60 ft. (blind beyond), Passive Perception 8",
+      "cr": "2",
+      "abilities": [
+        "Ooze Cube: Takes up entire space, creatures inside cube can be seen but have total cover. Creature within 5 ft. can use action to pull creature/object out (DC 12 STR)",
+        "Transparent: Even when cube in plain sight, DC 15 Perception check to spot cube if motionless"
+      ],
+      "actions": [
+        "Pseudopod: +4 to hit, 5 ft., 3d6 acid",
+        "Engulf: Moves up to speed, can enter Large or smaller creatures' spaces. Creature must DC 12 DEX save or take 3d6 acid and engulfed. Engulfed creature can't breathe, restrained, takes 6d6 acid at start of each cube's turn. Can try to escape with DC 12 STR check on its turn"
+      ]
+    },
+    {
+      "name": "Rust Monster",
+      "size": "Medium",
+      "type": "monstrosity",
+      "alignment": "Unaligned",
+      "ac": 14,
+      "hp": 27,
+      "speed": "40 ft.",
+      "str": 13,
+      "dex": 12,
+      "con": 13,
+      "int": 2,
+      "wis": 13,
+      "cha": 6,
+      "senses": "Darkvision 60 ft., Passive Perception 11",
+      "cr": "1/2",
+      "abilities": [
+        "Iron Scent: Can pinpoint by scent location of ferrous metal within 30 ft.",
+        "Rust Metal: Nonmagical ferrous metal weapon that hits takes permanent -1 penalty (destroyed at -5). Nonmagical ammunition destroyed"
+      ],
+      "actions": [
+        "Bite: +3 to hit, 5 ft., 1d8+1 piercing",
+        "Antennae: Touch one nonmagical ferrous metal object within 5 ft. not worn/carried, object destroyed. If worn/carried, DC 11 DEX save or item takes permanent -1 penalty (object destroyed at AC 10 or -5 weapon penalty)"
+      ]
+    },
+    {
+      "name": "Ettercap",
+      "size": "Medium",
+      "type": "monstrosity",
+      "alignment": "Neutral Evil",
+      "ac": 13,
+      "hp": 44,
+      "speed": "30 ft., climb 30 ft.",
+      "str": 14,
+      "dex": 15,
+      "con": 13,
+      "int": 7,
+      "wis": 12,
+      "cha": 8,
+      "skills": "Perception +3, Stealth +4, Survival +3",
+      "senses": "Darkvision 60 ft., Passive Perception 13",
+      "languages": "—",
+      "cr": "2",
+      "abilities": [
+        "Spider Climb: Climb difficult surfaces/upside down",
+        "Web Sense: While in contact with web, knows exact location of creatures in contact with same web",
+        "Web Walker: Ignores movement restrictions from webbing"
+      ],
+      "actions": [
+        "Multiattack: Two attacks (bite and claws)",
+        "Bite: +4 to hit, 5 ft., 1d6+2 piercing plus 1d8 poison, DC 11 CON save or poisoned 1 min (repeat save each turn, restrained while poisoned)",
+        "Claws: +4 to hit, 5 ft., 2d4+2 slashing",
+        "Web (Recharge 5-6): +4 to hit, 30/60 ft., target restrained by webbing (DC 11 STR check or 1d4 slashing to escape, AC 10, 5 HP, vulnerable to fire, immune to bludgeoning/poison/psychic)"
+      ]
+    },
+    {
+      "name": "Phase Spider",
+      "size": "Large",
+      "type": "monstrosity",
+      "alignment": "Unaligned",
+      "ac": 13,
+      "hp": 32,
+      "speed": "30 ft., climb 30 ft.",
+      "str": 15,
+      "dex": 15,
+      "con": 12,
+      "int": 6,
+      "wis": 10,
+      "cha": 6,
+      "skills": "Stealth +6",
+      "senses": "Darkvision 60 ft., Passive Perception 10",
+      "cr": "3",
+      "abilities": [
+        "Ethereal Jaunt: Bonus action to shift between Material and Ethereal Plane",
+        "Spider Climb: Climb difficult surfaces/upside down",
+        "Web Walker: Ignores movement restrictions from webbing"
+      ],
+      "actions": [
+        "Bite: +4 to hit, 5 ft., 1d10+2 piercing plus 4d8 poison, DC 11 CON save or takes full poison (half on success)"
+      ]
+    },
+    {
+      "name": "Giant Spider",
+      "size": "Large",
+      "type": "beast",
+      "alignment": "Unaligned",
+      "ac": 14,
+      "hp": 26,
+      "speed": "30 ft., climb 30 ft.",
+      "str": 14,
+      "dex": 16,
+      "con": 12,
+      "int": 2,
+      "wis": 11,
+      "cha": 4,
+      "skills": "Stealth +7",
+      "senses": "Blindsight 10 ft., darkvision 60 ft., Passive Perception 10",
+      "cr": "1",
+      "abilities": [
+        "Spider Climb: Climb difficult surfaces/upside down",
+        "Web Sense: While in contact with web, knows exact location of creatures in contact with same web",
+        "Web Walker: Ignores movement restrictions from webbing"
+      ],
+      "actions": [
+        "Bite: +5 to hit, 5 ft., 1d8+3 piercing, DC 11 CON save or 2d8 poison (half on success), reduced to 0 HP = poisoned 1 hour (even after regaining HP)",
+        "Web (Recharge 5-6): +5 to hit, 30/60 ft., target restrained by webbing (DC 12 STR check or 2d4 slashing to escape, AC 10, 5 HP, vulnerable to fire, immune to bludgeoning/poison/psychic)"
+      ]
+    },
+    {
+      "name": "Grick",
+      "size": "Medium",
+      "type": "monstrosity",
+      "alignment": "Neutral",
+      "ac": 14,
+      "hp": 27,
+      "speed": "30 ft., climb 30 ft.",
+      "str": 14,
+      "dex": 14,
+      "con": 11,
+      "int": 3,
+      "wis": 14,
+      "cha": 5,
+      "resistances": "Bludgeoning, piercing, slashing from nonmagical attacks",
+      "senses": "Darkvision 60 ft., Passive Perception 12",
+      "cr": "2",
+      "abilities": [
+        "Stone Camouflage: Advantage on Stealth checks in rocky terrain"
+      ],
+      "actions": [
+        "Multiattack: One bite, four tentacle attacks",
+        "Tentacles: +4 to hit, 5 ft., 1d4+2 slashing",
+        "Bite: +4 to hit, 5 ft., 2d6+2 piercing"
+      ]
+    },
+    {
+      "name": "Quaggoth",
+      "size": "Medium",
+      "type": "humanoid (quaggoth)",
+      "alignment": "Chaotic Neutral",
+      "ac": 13,
+      "hp": 45,
+      "speed": "30 ft., climb 30 ft.",
+      "str": 17,
+      "dex": 12,
+      "con": 16,
+      "int": 6,
+      "wis": 12,
+      "cha": 7,
+      "skills": "Athletics +5",
+      "immunities": "Poison",
+      "senses": "Darkvision 120 ft., Passive Perception 11",
+      "languages": "Undercommon",
+      "cr": "2",
+      "abilities": [
+        "Wounded Fury: While below half HP, advantage on attack rolls. When reduced to 0 HP and unconscious, makes melee attack vs creature within reach as reaction"
+      ],
+      "actions": [
+        "Multiattack: Two claw attacks",
+        "Claw: +5 to hit, 5 ft., 1d6+3 slashing"
+      ]
+    },
+    {
+      "name": "Troglodyte",
+      "size": "Medium",
+      "type": "humanoid (troglodyte)",
+      "alignment": "Chaotic Evil",
+      "ac": 11,
+      "hp": 13,
+      "speed": "30 ft.",
+      "str": 14,
+      "dex": 10,
+      "con": 14,
+      "int": 6,
+      "wis": 10,
+      "cha": 6,
+      "skills": "Stealth +2",
+      "senses": "Darkvision 60 ft., Passive Perception 10",
+      "languages": "Troglodyte",
+      "cr": "1/4",
+      "abilities": [
+        "Chameleon Skin: Advantage on Stealth checks",
+        "Stench: Creature starts turn within 5 ft., DC 12 CON save or poisoned until start of next turn (succeeds = immune 1 hour)",
+        "Sunlight Sensitivity: Disadvantage in sunlight"
+      ],
+      "actions": [
+        "Multiattack: Three attacks (bite and two claws or three claws)",
+        "Bite: +4 to hit, 5 ft., 1d4+2 piercing",
+        "Claw: +4 to hit, 5 ft., 1d4+2 slashing"
+      ]
+    },
+    {
+      Drow Elite Warrior",
+      "size": "Medium",
+      "type": "humanoid (elf)",
+      "alignment": "Neutral Evil",
+      "ac": 18,
+      "hp": 71,
+      "speed": "30 ft.",
+      "str": 13,
+      "dex": 18,
+      "con": 14,
+      "int": 11,
+      "wis": 13,
+      "cha": 12,
+      "saves": "Dex +7, Con +5, Wis +4",
+      "skills": "Perception +4, Stealth +9",
+      "senses": "Darkvision 120 ft., Passive Perception 14",
+      "languages": "Elvish, Undercommon",
+      "cr": "5",
+      "abilities": [
+        "Fey Ancestry: Advantage on saves vs charmed, magic can't put to sleep",
+        "Sunlight Sensitivity: Disadvantage in sunlight",
+        "Innate Spellcasting: Cha, DC 12, dancing lights at will, darkness and faerie fire 1/day each"
+      ],
+      "actions": [
+        "Multiattack: Two shortsword attacks",
+        "Shortsword: +7 to hit, 5 ft., 1d6+4 piercing plus 3d6 poison",
+        "Hand Crossbow: +7 to hit, 30/120 ft., 1d6+4 piercing plus poison (DC 13 CON save or poisoned 1 hour)"
+      ],
+      "reactions": [
+        "Parry: +3 AC vs one melee attack"
+      ]
+    },
+    {
+      "name": "Drow Priestess of Lolth",
+      "size": "Medium",
+      "type": "humanoid (elf)",
+      "alignment": "Neutral Evil",
+      "ac": 16,
+      "hp": 71,
+      "speed": "30 ft.",
+      "str": 10,
+      "dex": 14,
+      "con": 16,
+      "int": 12,
+      "wis": 17,
+      "cha": 18,
+      "saves": "Con +6, Wis +6",
+      "skills": "Insight +6, Perception +6, Religion +5, Stealth +5",
+      "senses": "Darkvision 120 ft., Passive Perception 16",
+      "languages": "Elvish, Undercommon",
+      "cr": "8",
+      "abilities": [
+        "Fey Ancestry: Advantage on saves vs charmed, magic can't put to sleep",
+        "Sunlight Sensitivity: Disadvantage in sunlight",
+        "Spellcasting: Wis, DC 14, +6 to hit. Cantrips: guidance, poison spray, resistance, spare the dying, thaumaturgy. 1st (4): animal friendship (spiders only), cure wounds, detect poison/disease, ray of sickness. 2nd (3): lesser restoration, protection from poison, web. 3rd (3): conjure animals (spiders), dispel magic. 4th (3): divination, freedom of movement. 5th (2): insect plague, mass cure wounds"
+      ],
+      "actions": [
+        "Multiattack: Two scourge attacks",
+        "Scourge: +5 to hit, 5 ft., 1d6+2 piercing plus 5d6 poison",
+        "Summon Demon (1/Day): Summon 1 shadow demon or 1d4 dretches"
+      ]
+    },
+    {
+      "name": "Duergar Warlord",
+      "size": "Medium",
+      "type": "humanoid (dwarf)",
+      "alignment": "Lawful Evil",
+      "ac": 20,
+      "hp": 75,
+      "speed": "25 ft.",
+      "str": 18,
+      "dex": 11,
+      "con": 17,
+      "int": 12,
+      "wis": 12,
+      "cha": 14,
+      "saves": "Str +7, Con +6",
+      "resistances": "Poison",
+      "senses": "Darkvision 120 ft., Passive Perception 11",
+      "languages": "Dwarvish, Undercommon",
+      "cr": "6",
+      "abilities": [
+        "Duergar Resilience: Advantage on saves vs poison, spells, illusions",
+        "Sunlight Sensitivity: Disadvantage in sunlight",
+        "Enlarge (Recharge after Short/Long Rest): Grow Large for 1 min"
+      ],
+      "actions": [
+        "Multiattack: Three warhammer attacks or two javelin attacks",
+        "Warhammer: +7 to hit, 5 ft., 1d8+4 bludgeoning or 1d10+4 bludgeoning (two-handed)",
+        "Javelin: +7 to hit, 30/120 ft., 1d6+4 piercing",
+        "Invisibility (Recharge after Short/Long Rest): Invisible until attacks or 1 hour",
+        "Call to Attack (1/Day): Each ally within 30 ft. can use reaction to make one weapon attack"
+      ]
+    },
+    {
+      "name": "Mind Flayer",
+      "size": "Medium",
+      "type": "aberration",
+      "alignment": "Lawful Evil",
+      "ac": 15,
+      "hp": 71,
+      "speed": "30 ft.",
+      "str": 11,
+      "dex": 12,
+      "con": 12,
+      "int": 19,
+      "wis": 17,
+      "cha": 17,
+      "saves": "Int +7, Wis +6, Cha +6",
+      "skills": "Arcana +7, Deception +6, Insight +6, Perception +6, Persuasion +6, Stealth +4",
+      "senses": "Darkvision 120 ft., Passive Perception 16",
+      "languages": "Deep Speech, Undercommon, telepathy 120 ft.",
+      "cr": "7",
+      "abilities": [
+        "Magic Resistance: Advantage on saves vs spells and magical effects",
+        "Innate Spellcasting (Psionics): Int, DC 15. At will: detect thoughts, levitate. 1/day: dominate monster, plane shift (self only)"
+      ],
+      "actions": [
+        "Tentacles: +7 to hit, 5 ft., 2d10+1 psychic, target grappled (DC 15 to escape), can only grapple one creature",
+        "Extract Brain: One incapacitated humanoid grappled by mind flayer, 10d10 piercing, target dies if reduced to 0 HP",
+        "Mind Blast (Recharge 5-6): 60-ft. cone, DC 15 INT save or 4d8+4 psychic and stunned 1 min (repeat save each turn)"
+      ]
+    },
+    {
+      "name": "Umber Hulk",
+      "size": "Large",
+      "type": "monstrosity",
+      "alignment": "Chaotic Evil",
+      "ac": 18,
+      "hp": 93,
+      "speed": "30 ft., burrow 20 ft.",
+      "str": 20,
+      "dex": 13,
+      "con": 20,
+      "int": 9,
+      "wis": 10,
+      "cha": 10,
+      "senses": "Darkvision 120 ft., tremorsense 60 ft., Passive Perception 10",
+      "cr": "5",
+      "abilities": [
+        "Confusing Gaze: When creature starts turn within 30 ft. and can see eyes, DC 15 CHA save or confused until start of next turn (roll d8: 1 no action, 2-6 no action and moves random, 7-8 melee attack vs random creature or nothing)",
+        "Tunneler: Burrow through solid rock at half speed, leaves 5-ft.-wide 8-ft.-high tunnel"
+      ],
+      "actions": [
+        "Multiattack: Three attacks (two claws, one mandibles) or claw, claw, and confused targets can't take reactions",
+        "Claw: +8 to hit, 5 ft., 1d8+5 slashing",
+        "Mandibles: +8 to hit, 5 ft., 2d8+5 slashing"
+      ]
+    },
+    {
+      "name": "Cloaker",
+      "size": "Large",
+      "type": "aberration",
+      "alignment": "Chaotic Neutral",
+      "ac": 14,
+      "hp": 78,
+      "speed": "10 ft., fly 40 ft.",
+      "str": 17,
+      "dex": 15,
+      "con": 12,
+      "int": 13,
+      "wis": 12,
+      "cha": 14,
+      "skills": "Stealth +5",
+      "senses": "Darkvision 60 ft., Passive Perception 11",
+      "cr": "8",
+      "abilities": [
+        "Damage Transfer: While attached, takes only half damage, attached creature takes other half",
+        "False Appearance: Indistinguishable from leather cloak while motionless",
+        "Light Sensitivity: Disadvantage in bright light"
+      ],
+      "actions": [
+        "Multiattack: Two attacks with tail (can replace one with Moan)",
+        "Tail: +6 to hit, 10 ft., 2d6+3 slashing",
+        "Bite: +6 to hit, 5 ft., 2d6+3 piercing, if Large or smaller, grappled (DC 14) and restrained until grapple ends, can't attack other targets",
+        "Moan: Each creature within 60 ft. DC 13 WIS save or frightened until end of cloaker's next turn. If save succeeds, immune to this cloaker's moan for 24 hours",
+        "Phantasms (Recharge 6): Creates 3 illusory duplicates for 1 min, move with it and mimic actions. Attack against it has 1 in 4 chance to hit duplicate instead. Duplicate destroyed if hit. All duplicates destroyed if cloaker takes damage"
+      ]
+    },
+    {
+      "name": "Otyugh",
+      "size": "Large",
+      "type": "aberration",
+      "alignment": "Neutral",
+      "ac": 14,
+      "hp": 114,
+      "speed": "30 ft.",
+      "str": 16,
+      "dex": 11,
+      "con": 19,
+      "int": 6,
+      "wis": 13,
+      "cha": 6,
+      "saves": "Con +7",
+      "senses": "Darkvision 120 ft., Passive Perception 11",
+      "languages": "Otyugh",
+      "cr": "5",
+      "abilities": [
+        "Limited Telepathy: Can magically transmit simple messages and images to any creature within 120 ft. that can understand a language"
+      ],
+      "actions": [
+        "Multiattack: Two tentacle attacks and one bite, or three tentacle attacks",
+        "Bite: +6 to hit, 5 ft., 2d8+3 piercing plus disease (DC 15 CON save or poisoned until disease cured, every 24 hours repeat save, reduce max HP by 1d10 on fail)",
+        "Tentacle: +6 to hit, 10 ft., 1d8+3 bludgeoning plus 1d8 piercing, Medium or smaller creature grappled (DC 13), max 2 targets",
+        "Tentacle Slam: Automatically hit one creature grappled, 1d8+3 bludgeoning plus 1d8 piercing"
+      ]
+    },
+    {
+      "name": "Hook Horror",
+      "size": "Large",
+      "type": "monstrosity",
+      "alignment": "Neutral",
+      "ac": 15,
+      "hp": 75,
+      "speed": "30 ft., climb 30 ft.",
+      "str": 18,
+      "dex": 10,
+      "con": 15,
+      "int": 6,
+      "wis": 12,
+      "cha": 7,
+      "skills": "Perception +4",
+      "senses": "Blindsight 60 ft., darkvision 120 ft., Passive Perception 14",
+      "languages": "Hook Horror",
+      "cr": "3",
+      "abilities": [
+        "Echolocation: Can't use blindsight while deafened",
+        "Keen Hearing: Advantage on Perception checks that rely on hearing"
+      ],
+      "actions": [
+        "Multiattack: Two hook attacks",
+        "Hook: +6 to hit, 10 ft., 2d6+4 piercing"
+      ]
+    },
+    {
+      "name": "Grell",
+      "size": "Medium",
+      "type": "aberration",
+      "alignment": "Neutral Evil",
+      "ac": 12,
+      "hp": 55,
+      "speed": "10 ft., fly 30 ft. (hover)",
+      "str": 15,
+      "dex": 14,
+      "con": 13,
+      "int": 12,
+      "wis": 11,
+      "cha": 9,
+      "skills": "Perception +4, Stealth +6",
+      "immunities": "Lightning",
+      "senses": "Blindsight 60 ft. (blind beyond), Passive Perception 14",
+      "cr": "3",
+      "actions": [
+        "Multiattack: One with tentacles, if hits, uses beak on same target",
+        "Tentacles: +4 to hit, 10 ft., 1d8+2 piercing plus 1d8 lightning, target grappled (DC 13, max one creature), DC 13 CON save or poisoned 1 min and paralyzed while poisoned (repeat save each turn)",
+        "Beak: +4 to hit, 5 ft., 2d4+2 piercing"
+      ]
+    },
+    {
+      "name": "Flameskull",
+      "size": "Tiny",
+      "type": "undead",
+      "alignment": "Neutral Evil",
+      "ac": 13,
+      "hp": 40,
+      "speed": "0 ft., fly 40 ft. (hover)",
+      "str": 1,
+      "dex": 17,
+      "con": 14,
+      "int": 16,
+      "wis": 10,
+      "cha": 11,
+      "skills": "Arcana +5, Perception +2",
+      "resistances": "Lightning, necrotic, piercing",
+      "immunities": "Cold, fire, poison",
+      "senses": "Darkvision 60 ft., Passive Perception 12",
+      "languages": "Common",
+      "cr": "4",
+      "abilities": [
+        "Illumination: Sheds 15 ft. bright light, 15 ft. dim",
+        "Magic Resistance: Advantage on saves vs spells",
+        "Rejuvenation: If destroyed, reforms in 1 hour with full HP unless sprinkled with holy water",
+        "Spellcasting: Int, DC 13. Cantrips: mage hand. 1st (3): magic missile, shield. 2nd (2): blur, flaming sphere. 3rd (1): fireball"
+      ],
+      "actions": [
+        "Multiattack: Two fire ray attacks",
+        "Fire Ray: +5 to hit, 30 ft., 3d6 fire"
+      ]
+    },
+    {
+      "name": "Vampire Spawn",
+      "size": "Medium",
+      "type": "undead",
+      "alignment": "Neutral Evil",
+      "ac": 15,
+      "hp": 82,
+      "speed": "30 ft.",
+      "str": 16,
+      "dex": 16,
+      "con": 16,
+      "int": 11,
+      "wis": 10,
+      "cha": 12,
+      "saves": "Dex +6, Wis +3",
+      "skills": "Perception +3, Stealth +6",
+      "resistances": "Necrotic; bludgeoning, piercing, slashing from nonmagical attacks",
+      "senses": "Darkvision 60 ft., Passive Perception 13",
+      "languages": "Languages it knew in life",
+      "cr": "5",
+      "abilities": [
+        "Regeneration: Regains 10 HP at start of turn if has at least 1 HP and isn't in sunlight or running water",
+        "Spider Climb: Climb difficult surfaces including upside down without check",
+        "Vampire Weaknesses: Can't enter residence without invitation, takes 20 acid in running water, 20 radiant in sunlight, stake through heart paralyzes",
+        "Forbiddance: Can't enter residence without invitation"
+      ],
+      "actions": [
+        "Multiattack: Two attacks, only one can be bite",
+        "Claws: +6 to hit, 5 ft., 2d4+3 slashing, grappled (DC 14)",
+        "Bite: +6 to hit, 5 ft., one willing or grappled/restrained creature, 1d6+3 piercing plus 2d6 necrotic, target max HP reduced by necrotic damage"
+      ]
+    },
+    {
+      "name": "Wraith",
+      "size": "Medium",
+      "type": "undead",
+      "alignment": "Neutral Evil",
+      "ac": 13,
+      "hp": 67,
+      "speed": "0 ft., fly 60 ft. (hover)",
+      "str": 6,
+      "dex": 16,
+      "con": 16,
+      "int": 12,
+      "wis": 14,
+      "cha": 15,
+      "resistances": "Acid, cold, fire, lightning, thunder; bludgeoning, piercing, slashing from nonmagical attacks",
+      "immunities": "Necrotic, poison",
+      "senses": "Darkvision 60 ft., Passive Perception 12",
+      "languages": "Languages it knew in life",
+      "cr": "5",
+      "abilities": [
+        "Incorporeal Movement: Move through creatures/objects, 1d10 force if ends turn inside",
+        "Sunlight Sensitivity: Disadvantage in sunlight"
+      ],
+      "actions": [
+        "Life Drain: +6 to hit, 5 ft., 4d8+3 necrotic, target DC 14 CON save or max HP reduced by damage (dies if reduced to 0)"
+      ],
+      "reactions": [
+        "Create Specter: When humanoid dies from life drain within 24 hours, specter rises from corpse under wraith's control"
+      ]
+    },
+    {
+      "name": "Banshee",
+      "size": "Medium",
+      "type": "undead",
+      "alignment": "Chaotic Evil",
+      "ac": 12,
+      "hp": 58,
+      "speed": "0 ft., fly 40 ft. (hover)",
+      "str": 1,
+      "dex": 14,
+      "con": 10,
+      "int": 12,
+      "wis": 11,
+      "cha": 17,
+      "saves": "Wis +2, Cha +5",
+      "resistances": "Acid, fire, lightning, thunder; bludgeoning, piercing, slashing from nonmagical attacks",
+      "immunities": "Cold, necrotic, poison",
+      "senses": "Darkvision 60 ft., Passive Perception 10",
+      "languages": "Common, Elvish",
+      "cr": "4",
+      "abilities": [
+        "Detect Life: Knows location of all living creatures within 5 miles",
+        "Incorporeal Movement: Move through creatures/objects, 1d10 force if ends turn inside"
+      ],
+      "actions": [
+        "Corrupting Touch: +4 to hit, 5 ft., 3d6+2 necrotic",
+        "Horrifying Visage: Each non-undead within 60 ft. that can see, DC 13 WIS save or frightened 1 min (repeat save each turn, can't take reactions if fails by 5+, ages 1d4×10 years if fail by 5+)",
+        "Wail (1/Day): 30 ft., each creature except constructs/undead DC 13 CON save or drops to 0 HP, if save takes 3d6 psychic"
+      ]
+    },
+    {
+      "name": "Mummy",
+      "size": "Medium",
+      "type": "undead",
+      "alignment": "Lawful Evil",
+      "ac": 11,
+      "hp": 58,
+      "speed": "20 ft.",
+      "str": 16,
+      "dex": 8,
+      "con": 15,
+      "int": 6,
+      "wis": 10,
+      "cha": 12,
+      "saves": "Wis +2",
+      "vulnerabilities": "Fire",
+      "resistances": "Bludgeoning, piercing, slashing from nonmagical attacks",
+      "immunities": "Necrotic, poison",
+      "senses": "Darkvision 60 ft., Passive Perception 10",
+      "languages": "Languages it knew in life",
+      "cr": "3",
+      "actions": [
+        "Multiattack: Two attacks, can use Dreadful Glare in place of one",
+        "Rotting Fist: +5 to hit, 5 ft., 2d6+3 bludgeoning plus 3d6 necrotic, target cursed with mummy rot (can't regain HP, max HP decreases 10 per 24 hours, dies at 0, remove curse ends)",
+        "Dreadful Glare: One creature within 60 ft., DC 11 WIS save or frightened until end of mummy's next turn (paralyzed if fails by 5+, immune for 24 hours if succeeds)"
+      ]
+    },
+    {
+      "name": "Ghost",
+      "size": "Medium",
+      "type": "undead",
+      "alignment": "Any",
+      "ac": 11,
+      "hp": 45,
+      "speed": "0 ft., fly 40 ft.",
+      "str": 7,
+      "dex": 13,
+      "con": 10,
+      "int": 10,
+      "wis": 12,
+      "cha": 17,
+      "resistances": "Acid, fire, lightning, thunder; bludgeoning, piercing, slashing from nonmagical attacks",
+      "immunities": "Cold, necrotic, poison",
+      "senses": "Darkvision 60 ft., Passive Perception 11",
+      "languages": "Languages it knew in life",
+      "cr": "4",
+      "abilities": [
+        "Ethereal Sight: See 60 ft. into Ethereal Plane",
+        "Incorporeal Movement: Move through creatures/objects, 1d10 force if ends turn inside"
+      ],
+      "actions": [
+        "Withering Touch: +5 to hit, 5 ft., 4d6+3 necrotic",
+        "Etherealness: Enter Ethereal Plane from Material or vice versa",
+        "Horrifying Visage: Each non-undead within 60 ft. that can see, DC 13 WIS save or frightened 1 min (repeat save each turn, ages 1d4×10 years if fails by 5+)",
+        "Possession (Recharge 6): One humanoid within 5 ft., DC 13 CHA save or possessed (ghost disappears, controls body, target incapacitated, retains personality/stats except uses ghost's CHA). Possession ends if body drops to 0 HP, ghost ends as bonus, or turned/forced out"
+      ]
+    },
+    {
+      "name": "Bone Devil",
+      "size": "Large",
+      "type": "fiend (devil)",
+      "alignment": "Lawful Evil",
+      "ac": 19,
+      "hp": 142,
+      "speed": "40 ft., fly 40 ft.",
+      "str": 18,
+      "dex": 16,
+      "con": 18,
+      "int": 13,
+      "wis": 14,
+      "cha": 16,
+      "saves": "Int +5, Wis +6, Cha +7",
+      "skills": "Deception +7, Insight +6",
+      "resistances": "Cold; bludgeoning, piercing, slashing from nonmagical attacks not silvered",
+      "immunities": "Fire, poison",
+      "senses": "Darkvision 120 ft., Passive Perception 12",
+      "languages": "Infernal, telepathy 120 ft.",
+      "cr": "9",
+      "abilities": [
+        "Devil's Sight: Magical darkness doesn't impede darkvision",
+        "Magic Resistance: Advantage on saves vs spells"
+      ],
+      "actions": [
+        "Multiattack: Three attacks (two claws, one sting)",
+        "Claw: +8 to hit, 10 ft., 1d8+4 slashing",
+        "Sting: +8 to hit, 10 ft., 2d8+4 piercing plus 5d6 poison, DC 14 CON save or poisoned 1 min (repeat save each turn)"
+      ]
+    },
+    {
+      "name": "Bearded Devil",
+      "size": "Medium",
+      "type": "fiend (devil)",
+      "alignment": "Lawful Evil",
+      "ac": 13,
+      "hp": 52,
+      "speed": "30 ft.",
+      "str": 16,
+      "dex": 15,
+      "con": 15,
+      "int": 9,
+      "wis": 11,
+      "cha": 11,
+      "saves": "Str +5, Con +4, Wis +2",
+      "resistances": "Cold; bludgeoning, piercing, slashing from nonmagical attacks not silvered",
+      "immunities": "Fire, poison",
+      "senses": "Darkvision 120 ft., Passive Perception 10",
+      "languages": "Infernal, telepathy 120 ft.",
+      "cr": "3",
+      "abilities": [
+        "Devil's Sight: Magical darkness doesn't impede darkvision",
+        "Magic Resistance: Advantage on saves vs spells",
+        "Steadfast: Can't be frightened while can see allied creature within 30 ft."
+      ],
+      "actions": [
+        "Multiattack: Two attacks (beard and glaive)",
+        "Beard: +5 to hit, 5 ft., 1d8+2 piercing plus 1d6 poison, target DC 12 CON save or poisoned 1 min (can't regain HP while poisoned, repeat save each turn)",
+        "Glaive: +5 to hit, 10 ft., 1d10+3 slashing, if target is creature other than undead/construct, must succeed DC 12 CON save or lose 1d10 HP at start of each turn due to infernal wound (any creature can use action to stanch wound with DC 12 WIS (Medicine) check, also heals if target receives magical healing)"
+      ]
+    },
+    {
+      "name": "Barbed Devil",
+      "size": "Medium",
+      "type": "fiend (devil)",
+      "alignment": "Lawful Evil",
+      "ac": 15,
+      "hp": 110,
+      "speed": "30 ft.",
+      "str": 16,
+      "dex": 17,
+      "con": 18,
+      "int": 12,
+      "wis": 14,
+      "cha": 14,
+      "saves": "Str +6, Con +7, Wis +5, Cha +5",
+      "skills": "Deception +5, Insight +5, Perception +8",
+      "resistances": "Cold; bludgeoning, piercing, slashing from nonmagical attacks not silvered",
+      "immunities": "Fire, poison",
+      "senses": "Darkvision 120 ft., Passive Perception 18",
+      "languages": "Infernal, telepathy 120 ft.",
+      "cr": "5",
+      "abilities": [
+        "Barbed Hide: Creature starts turn grappled by devil takes 1d10 piercing",
+        "Devil's Sight: Magical darkness doesn't impede darkvision",
+        "Magic Resistance: Advantage on saves vs spells"
+      ],
+      "actions": [
+        "Multiattack: Three attacks (one tail, two claws)",
+        "Claw: +6 to hit, 5 ft., 1d6+3 piercing",
+        "Tail: +6 to hit, 5 ft., 2d6+3 piercing",
+        "Hurl Flame: +5 to hit, 150 ft., 3d6 fire, ignites flammable objects"
+      ]
+    },
+    {
+      "name": "Chain Devil",
+      "size": "Medium",
+      "type": "fiend (devil)",
+      "alignment": "Lawful Evil",
+      "ac": 16,
+      "hp": 85,
+      "speed": "30 ft.",
+      "str": 18,
+      "dex": 15,
+      "con": 18,
+      "int": 11,
+      "wis": 12,
+      "cha": 14,
+      "saves": "Con +7, Wis +4, Cha +5",
+      "resistances": "Cold; bludgeoning, piercing, slashing from nonmagical attacks not silvered",
+      "immunities": "Fire, poison",
+      "senses": "Darkvision 120 ft., Passive Perception 11",
+      "languages": "Infernal, telepathy 120 ft.",
+      "cr": "8",
+      "abilities": [
+        "Devil's Sight: Magical darkness doesn't impede darkvision",
+        "Magic Resistance: Advantage on saves vs spells"
+      ],
+      "actions": [
+        "Multiattack: Two chain attacks",
+        "Chain: +8 to hit, 10 ft., 2d6+4 slashing, target grappled (DC 14, one creature per chain, devil has two chains)",
+        "Animate Chains (Recharges after Short/Long Rest): Up to four chains within 60 ft. magically sprout razor-edged barbs and animate under devil's control for 1 min or until devil is incapacitated. Each animated chain is object with AC 20, 20 HP, resistance to piercing, immunity to psychic and thunder. When devil uses Multiattack, can use each animated chain to make one additional chain attack. Animated chain can grapple but can't be damaged by devil"
+      ],
+      "reactions": [
+        "Unnerving Mask: When creature devil can see starts turn within 30 ft., if devil not incapacitated and can see creature, can create illusion that makes it look like creature's departed loved one or mortal enemy. Creature must succeed DC 14 WIS save or frightened until end of its turn"
+      ]
+    },
+    {
+      "name": "
